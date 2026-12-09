@@ -1,7 +1,7 @@
 # Concordia [concordia.appuniversa.com](https://concordia.appuniversa.com)
 
+A cloud-native application
 
-Cloud-native application
 An AI context layer and knowledge base for teams and organizations
 
 Task tracker tool
