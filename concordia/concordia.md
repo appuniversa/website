@@ -18,11 +18,21 @@ An instance of Postgres database
 A Kubernetes volume or S3-compatible storage
 
 ## Purpose
-An irreplaceable productivity layer for any team and organization because this is where humans and AI models get their understanding of the endeavor at hand.
+An irreplaceable productivity layer for any team and organization, because this is where humans and AI models get their understanding of the endeavor at hand.
+A single place to house group knowledge and comprehension.
 
-A one place to house any group’s knowledge and comprehension of any venture.
+### Shared human & AI understanding
+People and AI collaborate to shape the knowledge base of the enterprise.
 
-Ingest numerous types of text-based documents that organizations already have.
+### AI context layer
+Provides a context layer for your agents, they connect to Concordia over standard MCP to get the understanding they need to accomplish their goals.
+
+### Ingest existing documents
+Ingests numerous types of text-based documents that organizations already have.
+
+### Task Tracker
+Create tasks that people and agents can manage and monitor together.
+
 
 ## Knowledge Fragment (KF)
 A knowledge base concept in Concordia
